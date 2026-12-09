@@ -3,9 +3,23 @@ import { Briefcase } from "lucide-react";
 const Experience = () => {
   const experiences = [
     {
-      company: "3SHULMOTORS PVT LTD",
+      company: "Spaculus Software",
+      role: "Senior Android Developer (Contract)",
+      period: "July 2026 – Present",
+      location: "Ahmedabad, Gujarat",
+      description: [
+        "Developed Android features using Kotlin, Jetpack Compose, and modern application architecture",
+        "Integrated Zoom Video SDK for real-time meetings, call lifecycle management, and Picture-in-Picture (PiP)",
+        "Implemented Socket.IO meeting events and AI-powered voice interactions using ElevenLabs WebSocket APIs",
+        "Built microphone audio streaming, voice playback, and live speech captions; handled audio interruptions and background calls",
+        "Integrated authentication, session, and application workflow APIs, plus Google Play Billing for subscriptions and token purchases",
+        "Improved connection recovery, application stability, and release readiness"
+      ]
+    },
+    {
+      company: "3Shul Motors Pvt Ltd",
       role: "Senior Software Engineer",
-      period: "May 2025 – Present",
+      period: "May 2025 – April 2026",
       location: "Ahmedabad, Gujarat",
       description: [
         "Integrated BLE communication for reliable hardware interaction and low-latency data exchange",
@@ -17,7 +31,7 @@ const Experience = () => {
       ]
     },
     {
-      company: "Technource",
+      company: "Technource Pvt Ltd",
       role: "Senior Android & Flutter Developer",
       period: "February 2024 – April 2025",
       location: "Ahmedabad, Gujarat",
@@ -34,9 +48,9 @@ const Experience = () => {
       period: "September 2022 – January 2024",
       location: "Ahmedabad, Gujarat",
       description: [
-        "Contributed to Truth Radio, a streaming application for audio and video content",
-        "Utilized Kotlin and ExoPlayer to handle media streaming and downloads",
-        "Enhanced IoT capabilities in existing applications through BLE connection improvements"
+        "Worked on R&D projects involving ExoPlayer media streaming and BLE communication for IoT applications",
+        "Handled requirements, estimation, testing, and coordination with firmware teams on BLE commands, FTP, and audio transfer",
+        "Implemented solutions using RxBLE and Room DB, managed multiple BLE connections, and supported technical proposal inputs"
       ]
     },
     {
@@ -45,7 +59,9 @@ const Experience = () => {
       period: "February 2022 – August 2022",
       location: "Ahmedabad, Gujarat",
       description: [
-        "Improved performance and added new features to IoT-based applications using Kotlin"
+        "Improved performance and stability of BLE-based Android applications by fixing critical bugs",
+        "Built Kotlin features using MVVM architecture and Jetpack Navigation",
+        "Optimized BLE communication and reliable data handling across multiple characteristics"
       ]
     },
     {
@@ -54,8 +70,9 @@ const Experience = () => {
       period: "November 2020 – February 2022",
       location: "Ahmedabad, Gujarat",
       description: [
-        "Delivered successful mobile solutions by implementing efficient API integration and Room DB",
-        "Created BLE communication and custom views for seamless user interaction"
+        "Developed BLE Android applications for scanning, connection, and real-time device communication",
+        "Integrated APIs and built custom views, responsive UI, theming, and localization",
+        "Applied MVVM, researched NFC (N-Tag256), and managed Play Store releases"
       ]
     },
     {
@@ -64,8 +81,9 @@ const Experience = () => {
       period: "September 2019 – March 2020",
       location: "Ahmedabad, Gujarat",
       description: [
-        "Developed Android applications with Java",
-        "Implemented features like API integration and user interface design"
+        "Learned Android fundamentals and integrated APIs using Retrofit in Java",
+        "Built UI layouts and worked with API responses to display data in the app",
+        "Collaborated with the team to learn development practices and improve coding skills"
       ]
     }
   ];
@@ -77,7 +95,7 @@ const Experience = () => {
           Work <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Experience</span>
         </h2>
         <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-          Professional journey across 6 companies, delivering innovative mobile solutions
+          Professional journey across 7 companies, delivering innovative mobile solutions
         </p>
         
         <div className="max-w-4xl mx-auto">

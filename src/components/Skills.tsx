@@ -10,22 +10,22 @@ const Skills = () => {
     {
       icon: <Smartphone className="w-6 h-6" />,
       title: "Mobile Frameworks & Architecture",
-      skills: ["Native Android", "Flutter", "MVVM", "Clean Architecture", "Jetpack Components"]
+      skills: ["Native Android", "Flutter", "MVVM", "MVI", "Clean Architecture", "SOLID Principles", "Jetpack Components", "Jetpack Compose"]
     },
     {
       icon: <Cpu className="w-6 h-6" />,
       title: "IoT & Communication",
-      skills: ["BLE", "NFC", "MQTT", "Socket.io", "Classic Bluetooth", "FTP", "OTA"]
+      skills: ["BLE", "NFC", "MQTT", "Socket.io", "Classic Bluetooth", "FTP", "OTA", "Zoom Video SDK", "WebSocket"]
     },
     {
       icon: <Database className="w-6 h-6" />,
       title: "Backend & Services",
-      skills: ["Retrofit", "JSON Parsing", "Firebase", "Agora.io", "REST APIs"]
+      skills: ["Retrofit", "JSON Parsing", "Firebase", "Agora.io", "ElevenLabs", "Clerk", "REST APIs", "Room", "RxBLE", "ExoPlayer"]
     },
     {
       icon: <CreditCard className="w-6 h-6" />,
       title: "Payments",
-      skills: ["Cashfree", "Stripe", "In-App Purchases"]
+      skills: ["Cashfree", "Stripe", "Google Play Billing", "In-App Purchases"]
     },
     {
       icon: <Sparkles className="w-6 h-6" />,
@@ -34,7 +34,7 @@ const Skills = () => {
     }
   ];
 
-  const tools = ["Android Studio", "Xcode", "Visual Studio", "Figma", "Photoshop", "Adobe XD"];
+  const tools = ["Android Studio", "Xcode", "Visual Studio", "Figma", "Photoshop", "Adobe XD", "Sentry"];
   const versionControl = ["Git", "GitHub", "GitLab", "Bitbucket", "Jira", "Trello", "Asana"];
 
   return (

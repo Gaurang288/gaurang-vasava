@@ -4,6 +4,33 @@ import { Button } from "@/components/ui/button";
 const Projects = () => {
   const projects = [
     {
+      title: "Kaizen OS – AI-powered Voice & Productivity Application",
+      description: "AI-powered voice and productivity app with real-time conversational audio, live captions, onboarding, and subscription features.",
+      tech: ["ElevenLabs", "WebSocket", "Clerk", "Google Play Billing", "Android"],
+      highlights: [
+        "Integrated ElevenLabs conversational voice over WebSocket for real-time audio communication",
+        "Implemented microphone audio capture, audio streaming, voice playback, and live speech captions",
+        "Managed voice session lifecycle, including start, pause, resume, and end",
+        "Built Clerk authentication with email/password, OTP, and Google Sign-In, plus onboarding and organization setup flows",
+        "Integrated Google Play Billing for subscriptions, plans, and token purchases with account-bound purchase validation"
+      ],
+      featured: true
+    },
+    {
+      title: "Iron Pipeline – Real-Time Meeting & Communication Platform",
+      description: "Real-time meeting platform with video calls, synchronized meeting events, audio streaming, and Android call continuity features.",
+      tech: ["Zoom Video SDK", "Socket.IO", "Android App Links", "Picture-in-Picture", "Foreground Services"],
+      highlights: [
+        "Integrated Zoom Video SDK for meetings, call lifecycle management, and raw audio capture and streaming",
+        "Implemented Picture-in-Picture, foreground service behavior, and call interruption handling",
+        "Added Socket.IO meeting events and lead engagement workflows",
+        "Built meeting entry flow across pre-lobby, waiting room, and active call states",
+        "Integrated Android App Links, deep links, and Google Play Install Referrer",
+        "Improved connection recovery and meeting state synchronization"
+      ],
+      featured: true
+    },
+    {
       title: "Secure Authentication App – 2FA Authenticator",
       description: "A secure TOTP authentication app similar to Google Authenticator with premium features.",
       tech: ["Kotlin", "Native Android", "In-App Purchases", "Encryption"],
@@ -32,6 +59,7 @@ const Projects = () => {
       tech: ["Kotlin", "ExoPlayer", "Agora.io", "Room", "Retrofit"],
       highlights: [
         "Customized ExoPlayer for adaptive M3U8 playback and offline downloads",
+        "Managed M3U8 playlists and improved playback stability for live and on-demand media",
         "Integrated Agora.io for live audio/video sessions",
         "Implemented background streaming, caching, and playback state management using MVVM"
       ],
@@ -65,9 +93,10 @@ const Projects = () => {
       description: "IoT-based smart cooking device control application with firmware update capabilities.",
       tech: ["Kotlin", "BLE", "FTP", "OTA", "MVVM"],
       highlights: [
+        "Handled client communication, requirement gathering, and delivery planning",
         "Handled multi-device BLE communication and file transfers",
         "Integrated OTA firmware updates and FTP file sharing for recipes and logs",
-        "Designed BLE log management system for diagnostics"
+        "Designed BLE log management for diagnostics and optimized database queries for app performance"
       ],
       featured: true
     },

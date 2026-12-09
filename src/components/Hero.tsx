@@ -26,13 +26,13 @@ const Hero = () => {
           </h1>
           
           <p className="text-2xl md:text-3xl text-muted-foreground mb-4 font-medium">
-            Senior Android Developer | Kotlin | Flutter | IoT (BLE, NFC, MQTT)
+            Senior Flutter & Android Developer | IoT / BLE
           </p>
           
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
-            Results-driven Mobile Application Developer with 5+ years of experience designing and delivering scalable,
-            high-performance Android and cross-platform applications. Specialized in IoT, BLE, NFC, MQTT,
-            and seamless hardware integration.
+            Senior Android Developer with 6+ years of experience building native Android and cross-platform applications,
+            including IoT and connected-device solutions. Focused on Kotlin, Flutter, modern app architecture,
+            real-time communication, and reliable mobile experiences.
           </p>
           
           <div className="flex flex-wrap gap-4 justify-center mb-8">

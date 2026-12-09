@@ -17,16 +17,13 @@ const Education = () => {
               
               <div className="flex-1">
                 <h3 className="text-2xl font-bold text-foreground mb-2">
-                  Bachelor of Engineering
+                  Bachelor of Computer Engineering
                 </h3>
-                <div className="text-lg text-primary font-semibold mb-2">
-                  Computer Engineering
-                </div>
                 <div className="text-foreground mb-2">
                   L.D. College of Engineering
                 </div>
                 <div className="text-accent font-medium">
-                  2013 – 2020
+                  2020
                 </div>
                 
                 <div className="mt-6 pt-6 border-t border-border">
